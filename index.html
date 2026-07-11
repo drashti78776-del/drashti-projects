@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Personal Portfolio of an aspiring Full Stack Web Developer. Showcasing projects, skills, education, and internship experience.">
+    <title>Developer Portfolio | Web Developer & UI/UX Designer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Preloader Loading Screen -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <span class="logo-text">PORTFOLIO</span>
+            </div>
+            <div class="loader-bar-container">
+                <div id="loader-bar" class="loader-bar"></div>
+            </div>
+            <div id="loader-percentage" class="loader-percentage">0%</div>
+        </div>
+    </div>
+
+    <!-- Custom Animated Cursor -->
+    <div id="custom-cursor" class="custom-cursor"></div>
+    <div id="custom-cursor-dot" class="custom-cursor-dot"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress-container" class="scroll-progress-container">
+        <div id="scroll-progress" class="scroll-progress"></div>
+        <div id="scroll-percent-tag" class="scroll-percent-tag">0%</div>
+    </div>
+
+    <!-- Interactive Canvas Particles Background -->
+    <canvas id="particles-canvas" class="particles-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header id="header" class="header">
+        <div class="header-container container">
+            <a href="#hero" class="logo" id="logo-link">
+                <span class="logo-accent">&lt;</span>Dev<span class="logo-accent">.</span>Port<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav id="nav-menu" class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Switcher Button -->
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <!-- Hamburger Menu for Mobile -->
+                <button id="menu-btn" class="menu-btn" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="hero" class="hero-section full-screen">
+            <div class="container hero-container-grid">
+                <div class="hero-content">
+                    <div class="badge hero-badge">Welcome to my space</div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Drashti Patel</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span id="typing-text" class="typing-text"></span><span class="typed-cursor">|</span>
+                    </h2>
+                    <p class="hero-desc">
+                        A passionate Web Development Intern and UI/UX Designer specialized in crafting beautiful, high-performing websites and digital applications that solve real-world problems.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="resume.html" target="_blank" class="btn btn-primary">
+                            <i class="fa-solid fa-file-arrow-down"></i> View Resume
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fa-solid fa-paper-plane"></i> Let's Talk
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/drashti78776-del" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/drashti-patel-8a0149355" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="profile-glow"></div>
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <img src="images/profile.jpg" alt="Drashti Patel" class="profile-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down" aria-label="Scroll to About Section">
+                <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+                <span class="scroll-text">Scroll Down</span>
+            </a>
+        </section>
+
+        <!-- 2. About Me Section -->
+        <section id="about" class="about-section section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Get To Know Me</span>
+                    <h2 class="title">About <span class="gradient-text">Me</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info-panel reveal-left">
+                        <h3 class="about-panel-title">Who I Am</h3>
+                        <p class="about-text">
+                            I am a third-year Electronics and Communication Engineering student and an aspiring Full Stack Web Developer. My passion lies in combining coding logic with sleek, accessible UI/UX layouts. I love taking complex problems and building straightforward, intuitive digital experiences.
+                        </p>
+                        <p class="about-text">
+                            Through personal projects and a recent internship, I have developed a strong foundation in modern frontend architectures and backend integrations. I am continuously learning and keeping up with modern web technologies.
+                        </p>
+
+                        <div class="about-details">
+                            <div class="detail-item"><strong>Location:</strong> Jaipur, Rajasthan</div>
+                            <div class="detail-item"><strong>Email:</strong> drashti78776@gmail.com</div>
+                            <div class="detail-item"><strong>Education:</strong> B.Tech (ECE)</div>
+                            <div class="detail-item"><strong>Goal:</strong> Secure a Full-time Software Engineering Position</div>
+                        </div>
+                    </div>
+
+                    <div class="about-cards reveal-right">
+                        <!-- Card 1: Objective -->
+                        <div class="about-card glow-card">
+                            <div class="about-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                            <h4>Career Objective</h4>
+                            <p>To leverage software engineering skills in web development to construct responsive, scalable web applications in a collaborative, fast-paced setting.</p>
+                        </div>
+
+                        <!-- Card 2: Passion -->
+                        <div class="about-card glow-card">
+                            <div class="about-card-icon"><i class="fa-solid fa-code"></i></div>
+                            <h4>Web Dev Passion</h4>
+                            <p>I view web development as the perfect fusion of science and art. Crafting smooth interfaces that render seamlessly across viewports makes me tick.</p>
+                        </div>
+
+                        <!-- Card 3: Soft Skills -->
+                        <div class="about-card glow-card">
+                            <div class="about-card-icon"><i class="fa-solid fa-users-gear"></i></div>
+                            <h4>Soft Skills</h4>
+                            <ul class="soft-skills-list">
+                                <li><i class="fa-solid fa-check"></i> Critical Problem Solving</li>
+                                <li><i class="fa-solid fa-check"></i> Active Collaboration</li>
+                                <li><i class="fa-solid fa-check"></i> Growth Mindset</li>
+                                <li><i class="fa-solid fa-check"></i> Adaptable & Quick Learner</li>
+                            </ul>
+                        </div>
+
+                        <!-- Card 4: Fun Facts -->
+                        <div class="about-card glow-card">
+                            <div class="about-card-icon"><i class="fa-solid fa-face-smile"></i></div>
+                            <h4>Fun Facts</h4>
+                            <ul class="fun-facts-list">
+                                <li><i class="fa-solid fa-mug-hot"></i> Powered by black coffee</li>
+                                <li><i class="fa-solid fa-gamepad"></i> Retro gaming enthusiast</li>
+                                <li><i class="fa-solid fa-cube"></i> Solves Rubik's cubes in under 30s</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Skills Section -->
+        <section id="skills" class="skills-section section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">My Capabilities</span>
+                    <h2 class="title">My <span class="gradient-text">Skills</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <!-- Skill Categories / Filtering toggles (Optional addition for styling) -->
+                <div class="skills-grid reveal-up">
+                    <!-- HTML5 -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon text-primary"><i class="fa-brands fa-html5"></i></div>
+                        <h4 class="skill-name">HTML5</h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="95%"></div>
+                        </div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+
+                    <!-- CSS3 -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon text-secondary"><i class="fa-brands fa-css3-alt"></i></div>
+                        <h4 class="skill-name">CSS3</h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="90%"></div>
+                        </div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon text-accent"><i class="fa-brands fa-js"></i></div>
+                        <h4 class="skill-name">JavaScript</h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="85%"></div>
+                        </div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+
+                    <!-- C -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon"><i class="fa-solid fa-c"></i></div>
+                        <h4 class="skill-name">C Programming</h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="80%"></div>
+                        </div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+
+                    <!-- C++ -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                        <h4 class="skill-name">C++</h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="75%"></div>
+                        </div>
+                        <span class="skill-percent">75%</span>
+                    </div>
+
+                    <!-- MySQL -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                        <h4 class="skill-name">MySQL</h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="80%"></div>
+                        </div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+
+                    <!-- Git -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+                        <h4 class="skill-name">Git</h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="88%"></div>
+                        </div>
+                        <span class="skill-percent">88%</span>
+                    </div>
+
+                    <!-- GitHub -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon"><i class="fa-brands fa-github"></i></div>
+                        <h4 class="skill-name">GitHub</h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="85%"></div>
+                        </div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+
+                    <!-- Responsive Design -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h4 class="skill-name">Responsive Design</h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="92%"></div>
+                        </div>
+                        <span class="skill-percent">92%</span>
+                    </div>
+
+                    <!-- React -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon text-primary"><i class="fa-brands fa-react"></i></div>
+                        <h4 class="skill-name">React <span class="badge badge-mini">Learning</span></h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="60%"></div>
+                        </div>
+                        <span class="skill-percent">60%</span>
+                    </div>
+
+                    <!-- Node.js -->
+                    <div class="skill-card glow-card">
+                        <div class="skill-icon text-secondary"><i class="fa-brands fa-node-js"></i></div>
+                        <h4 class="skill-name">Node.js <span class="badge badge-mini">Learning</span></h4>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-progress="50%"></div>
+                        </div>
+                        <span class="skill-percent">50%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4 & 5. Education & Internship timelines -->
+        <section id="experience" class="experience-section section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Timeline & Milestones</span>
+                    <h2 class="title">Education & <span class="gradient-text">Internship</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line-center"></div>
+
+                    <!-- Timeline Item 1: Internship (Navodita Infotech) -->
+                    <div class="timeline-item timeline-left reveal-left">
+                        <div class="timeline-bullet"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="timeline-card glow-card">
+                            <div class="timeline-date">June 2026 - Present</div>
+                            <h3 class="timeline-title">Web Development Intern</h3>
+                            <h4 class="timeline-subtitle text-secondary">Navodita Infotech</h4>
+                            
+                            <div class="timeline-details mt-10">
+                                <p><strong>Key Responsibilities:</strong></p>
+                                <ul class="timeline-bullets">
+                                    <li>Developing user interface mockups and clean frontend components using semantic HTML, CSS styling conventions, and raw JavaScript.</li>
+                                    <li>Optimizing web pages for responsive, fluid layout designs across multiple viewport breaking points.</li>
+                                    <li>Assisting in backend connectivity APIs and resolving frontend routing discrepancies.</li>
+                                </ul>
+                                
+                                <p class="mt-10"><strong>Technologies Used:</strong></p>
+                                <div class="tag-container">
+                                    <span class="tag">HTML5</span>
+                                    <span class="tag">CSS3</span>
+                                    <span class="tag">JavaScript (ES6)</span>
+                                    <span class="tag">Responsive Web Design</span>
+                                    <span class="tag">Git</span>
+                                </div>
+                                
+                                <p class="mt-10"><strong>Learning Outcomes & Achievements:</strong></p>
+                                <ul class="timeline-bullets">
+                                    <li>Gained solid hands-on experience in cross-browser testing and performance tuning.</li>
+                                    <li>Successfully resolved page responsiveness bugs, improving rendering speeds.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2: Education (College) -->
+                    <div class="timeline-item timeline-right reveal-right">
+                        <div class="timeline-bullet"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="timeline-card glow-card">
+                            <div class="timeline-date">2024 - 2028</div>
+                             <h3 class="timeline-title">B.Tech in Electronics & Communication</h3>
+                            <h4 class="timeline-subtitle text-secondary">Arya College of Engineering and IT</h4>
+                            
+                            <div class="timeline-details mt-10">
+                                <p><strong>CGPA:</strong> 8.7 / 10.0 (Placeholder for Academic Standing)</p>
+                                <p class="mt-10"><strong>Relevant Coursework:</strong></p>
+                                <ul class="timeline-bullets">
+                                    <li>Analog & Digital Communication</li>
+                                    <li>Microprocessors & Embedded Systems</li>
+                                    <li>Data Communication & Networks</li>
+                                    <li>Signals & Systems</li>
+                                    <li>Web Engineering Fundamentals</li>
+                                    <li>Object-Oriented Programming (C++)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Services Section -->
+        <section id="services" class="services-section section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">What I Offer</span>
+                    <h2 class="title">My professional <span class="gradient-text">Services</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="services-grid reveal-up">
+                    <!-- Service 1: Frontend Development -->
+                    <div class="service-card glow-card">
+                        <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="service-title">Frontend Development</h3>
+                        <p class="service-desc">Translating wireframes and interactive specifications into clean, semantic markup files and pixel-perfect layouts using robust scripting protocols.</p>
+                    </div>
+
+                    <!-- Service 2: Responsive Website Design -->
+                    <div class="service-card glow-card">
+                        <div class="service-icon"><i class="fa-solid fa-crop-simple"></i></div>
+                        <h3 class="service-title">Responsive Design</h3>
+                        <p class="service-desc">Crafting versatile stylesheet modules ensuring pages render cohesively on all modern viewports including mobile phones, tablets, and high-DPI desktop rigs.</p>
+                    </div>
+
+                    <!-- Service 3: Landing Page Design -->
+                    <div class="service-card glow-card">
+                        <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3 class="service-title">Landing Page Design</h3>
+                        <p class="service-desc">Creating conversions-focused landing pages loaded with micro-interactions, responsive form layouts, call-to-actions, and supercharged loading speeds.</p>
+                    </div>
+
+                    <!-- Service 4: UI Development -->
+                    <div class="service-card glow-card">
+                        <div class="service-icon"><i class="fa-solid fa-cubes"></i></div>
+                        <h3 class="service-title">UI Development</h3>
+                        <p class="service-desc">Refining mock designs with advanced layout libraries, glassmorphic structures, particle canvas layers, and rich lighting systems.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Certificates Section -->
+        <section id="certificates" class="certificates-section section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Verifications</span>
+                    <h2 class="title">Certificates & <span class="gradient-text">Credentials</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="certificates-grid reveal-up">
+                    <!-- Certificate 1: MERN Full Stack by Unstop -->
+                    <div class="certificate-card glow-card lightbox-trigger" data-title="MERN Full Stack Certification" data-issuer="Unstop" data-date="July 2026" data-file="images/cert_unstop.jpg">
+                        <div class="certificate-badge"><i class="fa-solid fa-medal"></i></div>
+                        <div class="cert-image-mock">
+                            <img src="images/cert_unstop.jpg" alt="MERN Full Stack Certification by Unstop" class="cert-img">
+                        </div>
+                        <div class="certificate-info">
+                            <h3 class="cert-title">MERN Full Stack</h3>
+                            <p class="cert-meta">Unstop &bull; 2026</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2: C Essentials 1 by Cisco Networking Academy -->
+                    <div class="certificate-card glow-card lightbox-trigger" data-title="C Essentials 1 Certification" data-issuer="Cisco Networking Academy" data-date="July 2025" data-file="images/cert_cisco.jpg">
+                        <div class="certificate-badge"><i class="fa-solid fa-medal"></i></div>
+                        <div class="cert-image-mock">
+                            <img src="images/cert_cisco.jpg" alt="C Essentials 1 Certification by Cisco Academy" class="cert-img">
+                        </div>
+                        <div class="certificate-info">
+                            <h3 class="cert-title">C Essentials 1</h3>
+                            <p class="cert-meta">Cisco Academy &bull; 2025</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3: Programming in C by Infosys Springboard -->
+                    <div class="certificate-card glow-card lightbox-trigger" data-title="Programming in C Certification" data-issuer="Infosys Springboard" data-date="June 2025" data-file="images/cert_infosys.jpg">
+                        <div class="certificate-badge"><i class="fa-solid fa-medal"></i></div>
+                        <div class="cert-image-mock">
+                            <img src="images/cert_infosys.jpg" alt="Programming in C Certification by Infosys Springboard" class="cert-img">
+                        </div>
+                        <div class="certificate-info">
+                            <h3 class="cert-title">Programming in C</h3>
+                            <p class="cert-meta">Infosys Springboard &bull; 2025</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 4: MongoDB Basics for Students by MongoDB -->
+                    <div class="certificate-card glow-card lightbox-trigger" data-title="MongoDB Basics for Students" data-issuer="MongoDB, Inc." data-date="July 2026" data-file="images/cert_mongodb.jpg">
+                        <div class="certificate-badge"><i class="fa-solid fa-medal"></i></div>
+                        <div class="cert-image-mock">
+                            <img src="images/cert_mongodb.jpg" alt="MongoDB Basics for Students by MongoDB" class="cert-img">
+                        </div>
+                        <div class="certificate-info">
+                            <h3 class="cert-title">MongoDB Basics</h3>
+                            <p class="cert-meta">MongoDB, Inc. &bull; 2026</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 5: Claude 101 by Anthropic -->
+                    <div class="certificate-card glow-card lightbox-trigger" data-title="Claude 101 Certification" data-issuer="Anthropic" data-date="July 2026" data-file="images/cert_claude.png">
+                        <div class="certificate-badge"><i class="fa-solid fa-medal"></i></div>
+                        <div class="cert-image-mock">
+                            <img src="images/cert_claude.png" alt="Claude 101 Certification by Anthropic" class="cert-img">
+                        </div>
+                        <div class="certificate-info">
+                            <h3 class="cert-title">Claude 101</h3>
+                            <p class="cert-meta">Anthropic &bull; 2026</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 6: Python Bootcamp by Hacker's Unity -->
+                    <div class="certificate-card glow-card lightbox-trigger" data-title="Python Bootcamp Participation" data-issuer="Hacker's Unity & DMV Technology" data-date="June 2025" data-file="images/cert_python.jpg">
+                        <div class="certificate-badge"><i class="fa-solid fa-medal"></i></div>
+                        <div class="cert-image-mock">
+                            <img src="images/cert_python.jpg" alt="Python Bootcamp Participation by Hacker's Unity" class="cert-img">
+                        </div>
+                        <div class="certificate-info">
+                            <h3 class="cert-title">Python Bootcamp</h3>
+                            <p class="cert-meta">Hacker's Unity &bull; 2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal for Certificates -->
+        <div id="lightbox-modal" class="lightbox-modal">
+            <button id="lightbox-close" class="lightbox-close" aria-label="Close Lightbox"><i class="fa-solid fa-xmark"></i></button>
+            <button id="lightbox-prev" class="lightbox-prev" aria-label="Previous Certificate"><i class="fa-solid fa-chevron-left"></i></button>
+            <button id="lightbox-next" class="lightbox-next" aria-label="Next Certificate"><i class="fa-solid fa-chevron-right"></i></button>
+            
+            <div class="lightbox-content">
+                <div id="lightbox-zoom-container" class="lightbox-zoom-container">
+                    <!-- Target image generated/rendered here -->
+                    <div id="lightbox-image-target"></div>
+                </div>
+                <div class="lightbox-details">
+                    <h3 id="lightbox-title">Certificate</h3>
+                    <p id="lightbox-meta">Issuer &bull; Date</p>
+                    <a id="lightbox-download" href="#" download class="btn btn-mini btn-primary mt-10" style="display: inline-flex; align-items: center; gap: 8px;"><i class="fa-solid fa-download"></i> Download Credentials</a>
+                    <!-- Zoom & Pan instructions overlay -->
+                    <div class="lightbox-controls-hint">
+                        <span><i class="fa-solid fa-magnifying-glass-plus"></i> Double click / Pinch to Zoom</span>
+                        <span><i class="fa-solid fa-arrows-up-down-left-right"></i> Drag to Pan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 9. Experience Counter & Interactive statistics Section -->
+        <section id="counters" class="counters-section section">
+            <div class="container counters-grid">
+                <!-- Counter Item 1: Projects -->
+                <div class="counter-card glow-card reveal-up">
+                    <div class="counter-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                    <div class="counter-number-container">
+                        <span class="counter-number" data-target="15">0</span><span class="counter-plus">+</span>
+                    </div>
+                    <p class="counter-label">Projects Completed</p>
+                </div>
+
+                <!-- Counter Item 2: Certificates -->
+                <div class="counter-card glow-card reveal-up" data-delay="100">
+                    <div class="counter-icon"><i class="fa-solid fa-file-contract"></i></div>
+                    <div class="counter-number-container">
+                        <span class="counter-number" data-target="6">0</span><span class="counter-plus">+</span>
+                    </div>
+                    <p class="counter-label">Certificates Earned</p>
+                </div>
+
+                <!-- Counter Item 3: Internship Duration -->
+                <div class="counter-card glow-card reveal-up" data-delay="200">
+                    <div class="counter-icon"><i class="fa-solid fa-hourglass-half"></i></div>
+                    <div class="counter-number-container">
+                        <span class="counter-number" data-target="2">0</span><span class="counter-plus"> Months</span>
+                    </div>
+                    <p class="counter-label">Internship Duration</p>
+                </div>
+
+                <!-- Counter Item 4: Technologies Learned -->
+                <div class="counter-card glow-card reveal-up" data-delay="300">
+                    <div class="counter-icon"><i class="fa-solid fa-gears"></i></div>
+                    <div class="counter-number-container">
+                        <span class="counter-number" data-target="10">0</span><span class="counter-plus">+</span>
+                    </div>
+                    <p class="counter-label">Technologies Learned</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bonus feature: GitHub Contribution Calendar Grid -->
+        <section id="github-contributions" class="github-section section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Activity Activity</span>
+                    <h2 class="title">GitHub <span class="gradient-text">Contributions</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="github-card glow-card reveal-up">
+                    <div class="github-card-header">
+                        <div class="github-profile-info">
+                            <i class="fa-brands fa-github text-xl"></i>
+                            <div>
+                                <span class="github-username">@drashtipatel-dev</span>
+                                <span class="github-status">Active Code Committer</span>
+                            </div>
+                        </div>
+                        <div class="github-summary-stats">
+                            <span class="github-stat-item"><strong>456</strong> commits this year</span>
+                            <span class="github-stat-item">Max Streak: <strong>18 days</strong></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Contribution calendar grid wrapper -->
+                    <div class="github-calendar-wrapper">
+                        <div class="github-calendar-labels">
+                            <span>Mon</span>
+                            <span>Wed</span>
+                            <span>Fri</span>
+                        </div>
+                        <div id="github-grid" class="github-grid">
+                            <!-- JavaScript generates contribution blocks here dynamically -->
+                        </div>
+                    </div>
+
+                    <div class="github-legend">
+                        <span>Less</span>
+                        <span class="legend-box level-0"></span>
+                        <span class="legend-box level-1"></span>
+                        <span class="legend-box level-2"></span>
+                        <span class="legend-box level-3"></span>
+                        <span class="legend-box level-4"></span>
+                        <span>More</span>
+                    </div>
+
+                    <!-- Popup details for selected day -->
+                    <div id="github-commit-details" class="github-commit-details mt-15 text-center hidden">
+                        <p id="github-details-text">Click a contribution square to view metrics</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Contact Section -->
+        <section id="contact" class="contact-section section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2 class="title">Contact <span class="gradient-text">Me</span></h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards Details -->
+                    <div class="contact-info reveal-left">
+                        <h3 class="contact-grid-title">Contact Information</h3>
+                        <p class="contact-grid-desc">Have an interesting project, internship opportunity, or just want to say hi? Feel free to reach out using the details below or fill in the form.</p>
+
+                        <div class="contact-details-list">
+                            <!-- Info 1 -->
+                            <div class="contact-info-card glow-card">
+                                <div class="info-card-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="info-card-content">
+                                    <h4>Phone</h4>
+                                    <p><a href="tel:+917877628550">+91 78776 28550</a></p>
+                                </div>
+                            </div>
+
+                            <!-- Info 2 -->
+                            <div class="contact-info-card glow-card">
+                                <div class="info-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="info-card-content">
+                                    <h4>Email</h4>
+                                    <p><a href="mailto:drashti78776@gmail.com">drashti78776@gmail.com</a></p>
+                                </div>
+                            </div>
+
+                            <!-- Info 3 -->
+                            <div class="contact-info-card glow-card">
+                                <div class="info-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="info-card-content">
+                                    <h4>Location</h4>
+                                    <p>Jaipur, Rajasthan &bull; Open to Remote Work</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Direct Social Portals -->
+                        <div class="contact-social-portal mt-20">
+                            <h4>Connect via Socials</h4>
+                            <div class="social-icons">
+                                <a href="https://www.linkedin.com/in/drashti-patel-8a0149355" target="_blank" rel="noopener" class="social-icon-link linkedin" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="https://github.com/drashti78776-del" target="_blank" rel="noopener" class="social-icon-link github" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                                <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon-link twitter" aria-label="Twitter Profile"><i class="fa-brands fa-x-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Panel -->
+                    <div class="contact-form-panel glow-card reveal-right">
+                        <h3 class="contact-grid-title">Send a Message</h3>
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <!-- Input name -->
+                            <div class="form-group">
+                                <label for="form-name">Full Name <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="form-name" class="form-control" placeholder="John Doe" required>
+                                </div>
+                                <span class="error-msg" id="name-error">Please enter your full name.</span>
+                            </div>
+
+                            <!-- Input email -->
+                            <div class="form-group">
+                                <label for="form-email">Email Address <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope input-icon"></i>
+                                    <input type="email" id="form-email" class="form-control" placeholder="john.doe@example.com" required>
+                                </div>
+                                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                            </div>
+
+                            <!-- Input subject -->
+                            <div class="form-group">
+                                <label for="form-subject">Subject <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-pen-nib input-icon"></i>
+                                    <input type="text" id="form-subject" class="form-control" placeholder="Internship Offer / Freelance Work" required>
+                                </div>
+                                <span class="error-msg" id="subject-error">Please enter a subject line.</span>
+                            </div>
+
+                            <!-- Input message -->
+                            <div class="form-group">
+                                <label for="form-message">Message <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <textarea id="form-message" class="form-control textarea" rows="5" placeholder="Write your message here..." required></textarea>
+                                </div>
+                                <span class="error-msg" id="message-error">Please enter your message.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form Success Modal Popup -->
+        <div id="success-modal" class="modal-overlay">
+            <div class="modal-card glow-card text-center">
+                <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <h3 class="modal-title">Message Sent Successfully!</h3>
+                <p class="modal-text">Thank you for reaching out, Drashti. Your message has been received, and I'll respond as soon as possible.</p>
+                <button id="close-modal-btn" class="btn btn-primary">Close</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- 12. Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <span class="logo-accent">&lt;</span>Dev<span class="logo-accent">.</span>Port<span class="logo-accent">/&gt;</span>
+                </a>
+                <p class="footer-desc mt-10">Constructing modern interactive websites that blend clean engineering with premium accessibility standards.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-socials-column">
+                <h4>Follow Me</h4>
+                <div class="social-icons">
+                    <a href="https://github.com/drashti78776-del" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/drashti-patel-8a0149355" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container text-center">
+            <p>&copy; 2026 Drashti Patel. All Rights Reserved. Built with <i class="fa-solid fa-heart text-accent"></i> &amp; Vanilla JS.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to Top Button">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- Custom Script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
